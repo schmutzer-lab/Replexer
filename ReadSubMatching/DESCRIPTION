@@ -1,0 +1,22 @@
+Package: ReadSubMatching
+Type: Package
+Title: Replexer
+Version: 1.0.0
+Author: Johannes Schwerdt
+Maintainer: Johannes Schwerdt <johannes_schwerdt@gmx.de>
+Description: Demultiplexing and Trimming Sequencing Reads.
+ High-throughput sequencing technologies often involve pooling multiple samples, each labeled
+ with unique identifiers called the barcode. Demultiplexing is a crucial step in sequencing
+ workflows where reads from multiple samples are pooled in a single experiment and later
+ reassigned to their originating samples. This process relies on short, predefined DNA
+ sequences known as barcodes that are attached to each molecule during library preparation.
+ After sequencing, the barcodes are identified within the reads and used to classify each read
+ to its corresponding component or sample. However, sequencing errors and incomplete reads can
+ complicate barcode identification and lead to ambiguous assignments. To address this, we
+ propose this toolbox.
+License: Proprietary
+Encoding: UTF-8
+LazyData: true
+Depends: R (>= 4.1.0)
+Imports: data.table, stats, rlang, Biostrings, edlibR, parallel, doParallel, foreach
+Config/roxygen2/version: 8.1.0
